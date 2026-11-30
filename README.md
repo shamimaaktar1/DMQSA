@@ -240,7 +240,7 @@ A worked example, a **Hybrid Quantum Drug Discovery Platform** — illustrates t
 <br>
 
 <p align="center">
-   <img src="https://github.com/user-attachments/assets/f127c426-f5cb-483c-ae3b-851c049a8a3d" 
+   <img src="https://github.com/user-attachments/assets/d2ec81a7-064a-4d63-95d6-9b89a743e042" 
         alt="An illustrative example of decision propagation and interdependencies among the six decision models" 
         width="1200" 
         height="838">
