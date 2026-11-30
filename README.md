@@ -9,11 +9,6 @@
 </div>
 
 <div align="center">
-  <h1 align="center">Decision Models for Selecting Architecture Patterns and Strategies in Quantum Software Systems</h1>
-</div>
-
-
-<div align="center">
     <a href="https://github.com/shamimaaktar1/DMQSA/">
       <img src="https://img.shields.io/badge/Code-GitHub-2d333b?style=flat-square&logo=github" alt="github">
     </a>
