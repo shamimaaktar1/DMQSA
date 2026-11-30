@@ -1,3 +1,13 @@
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/fa49cdf3-b8c1-439e-aff7-9802bc1c5c10" 
+         alt="Logo" 
+         width="1200" 
+         height="738" />
+</p>
+<div align="center">
+  <h1 align="center">Decision Models for Selecting Architecture Patterns and Strategies in Quantum Software Systems</h1>
+</div>
+
 <div align="center">
   <h1 align="center">Decision Models for Selecting Architecture Patterns and Strategies in Quantum Software Systems</h1>
 </div>
