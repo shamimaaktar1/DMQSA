@@ -179,7 +179,7 @@ This decision model provides a structured approach to selecting suitable archite
 
 <br>
 <p align="center">
-   <img src="https://github.com/user-attachments/assets/853eb1d9-cc23-4d54-a7ef-ca4bb009e361" 
+   <img src="https://github.com/user-attachments/assets/037ab4e7-9604-4673-ab58-63b60a481779" 
         alt="Decision Model for Data Processing" 
         width="1200" 
         height="1015">
