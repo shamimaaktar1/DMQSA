@@ -1,3 +1,4 @@
+<img width="1932" height="2416" alt="1st Revision Decision Models for Selecting Patterns and Strategies in Quantum Software Systems-Communication v02" src="https://github.com/user-attachments/assets/dd336fc7-3718-4dd8-b466-6e6fcad1a64d" />
 <p align="center">
     <img src="https://github.com/user-attachments/assets/fa49cdf3-b8c1-439e-aff7-9802bc1c5c10" 
          alt="Logo" 
@@ -152,13 +153,14 @@ The decision model for communication in quantum software systems provides a stru
 <br>
 
 <p align="center">
-   <img src="https://github.com/user-attachments/assets/d1e6398f-8418-4943-b677-a79cd2944864" 
+   <img src="https://github.com/user-attachments/assets/6d610dc9-3527-4193-97d2-de33e9e6cdec" 
         alt="Decision Model for Communication" 
         width="1200" 
         height="1477">
 </p>
 
 <p align="center"><b>Figure 3:</b> Decision model for selecting architecture patterns and strategies for communication</p>
+
 
 #### Decision Model for Decomposition
 
@@ -194,14 +196,13 @@ This decision model guides quantum software developers in selecting fault tolera
 
 <br>
 <p align="center">
-   <img src="https://github.com/user-attachments/assets/cc3e4bf5-5137-4008-8a7a-891db10ad4e4" 
+   <img src="https://github.com/user-attachments/assets/623b2e99-0985-4991-8de8-d3a8b7f5d296" 
         alt="Decision Model for Fault Tolerance" 
         width="1200" 
         height="1015">
 </p>
 
 <p align="center"><b>Figure 6:</b> Decision model for selecting architecture patterns and strategies for fault tolerance</p>
-
 
 #### Decision Model for Integration and Optimization
 
@@ -210,7 +211,7 @@ This decision model guides quantum software developers in selecting architecture
 
 <br>
 <p align="center">
-   <img src="https://github.com/user-attachments/assets/965e9762-2ecd-4a29-8426-a86a34b3c9c1" 
+   <img src="https://github.com/user-attachments/assets/c0b58fba-6cd6-495a-9feb-f78b0f6cd56a" 
         alt="Decision Model for Integration and Optimization" 
         width="100%">
 </p>
